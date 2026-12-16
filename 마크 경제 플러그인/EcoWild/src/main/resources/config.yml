@@ -1,0 +1,27 @@
+# EcoWild 기본 설정
+timezone: Asia/Seoul
+
+economy:
+  starting-balance: 5000      # 처음 접속 시 지급 금액
+  pay-confirm: true           # 송금 전 확인 단계
+  pay-confirm-seconds: 30
+
+notes:
+  min-amount: 100
+  max-amount: 100000000
+  remove-invalid-notes: true  # 위조/사용된 지폐 발견 시 인벤토리에서 제거
+
+shop:
+  default-daily-limit: 256    # 아이템별 1인 하루 판매 한도(개). shop.yml 에서 개별 지정 가능, -1 = 무제한
+  max-sell-ratio: 0.6         # 판매가는 구매가의 이 비율을 넘을 수 없음
+
+auction:
+  fee-percent: 5.0            # 판매 수수료(%) - 판매자가 받는 금액에서 차감, 경제에서 소각
+  min-price: 1
+  max-price: 1000000000
+  max-listings-per-player: 20
+  banned-materials: [BEDROCK, BARRIER, COMMAND_BLOCK, CHAIN_COMMAND_BLOCK, REPEATING_COMMAND_BLOCK, STRUCTURE_BLOCK, JIGSAW, SPAWNER, DEBUG_STICK, KNOWLEDGE_BOOK]
+
+gui:
+  filler-material: GRAY_STAINED_GLASS_PANE   # 빈 칸 장식. AIR 로 설정하면 비움
+  click-cooldown-ms: 250
